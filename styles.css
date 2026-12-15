@@ -60,6 +60,15 @@ to{opacity:1;clip-path:inset(0 0 0 0);transform:none}
 @keyframes plx{from{transform:translateY(-8%)}
 to{transform:translateY(8%)}
 }
+.rmarq{position:relative;overflow:hidden;-webkit-mask-image:linear-gradient(90deg,transparent 0,#000 6%,#000 94%,transparent 100%);mask-image:linear-gradient(90deg,transparent 0,#000 6%,#000 94%,transparent 100%)}
+.rmarq:focus-visible{outline:2px solid #E3AE97;outline-offset:4px}
+.rtrack{display:flex;width:max-content;animation:rmarq 80s linear infinite}
+.rmarq:hover .rtrack,.rmarq:focus-within .rtrack{animation-play-state:paused}
+.rset{display:flex;gap:24px;padding-right:24px}
+.rcard{flex:0 0 380px;box-sizing:border-box}
+@keyframes rmarq{from{transform:translateX(0)}
+to{transform:translateX(-50%)}
+}
 .mtog,.burger,.monly{display:none}
 @media (max-width: 760px){
 .util{display:none !important}
@@ -96,9 +105,11 @@ h2{font-size:34px !important;line-height:1.12 !important}
 .teamrow::-webkit-scrollbar{display:none}
 .tcard{flex:0 0 82%;scroll-snap-align:center;aspect-ratio:auto !important;min-height:540px}
 .tcard p{font-size:14px !important}
-.revrow{display:flex !important;overflow-x:auto;scroll-snap-type:x mandatory;gap:14px !important;margin:0 -20px;padding:0 20px 8px;scrollbar-width:none}
-.revrow::-webkit-scrollbar{display:none}
-.revrow>figure{flex:0 0 84%;scroll-snap-align:center;padding:26px 22px 24px !important}
+.rcard{flex-basis:300px !important;padding:26px 22px 24px !important}
+.rset{gap:14px !important;padding-right:14px !important}
+.rtrack{animation-duration:60s !important}
+.rhead{padding-bottom:36px !important}
+.rspace{height:64px !important}
 .field input,.field select{font-size:16px;padding:13px 12px}
 .fwrap{padding:52px 20px 24px !important;gap:32px !important}
 .fwrap a{display:inline-block;padding:7px 0}
@@ -108,7 +119,10 @@ h2{font-size:34px !important;line-height:1.12 !important}
 .fbot{padding:16px 20px 32px !important}
 .fbot a{display:inline-block;padding:10px 0}
 }
-@media (prefers-reduced-motion: reduce){.plx{animation:none !important}
+@media (prefers-reduced-motion: reduce){.rtrack{animation:none !important}
+.rmarq{overflow-x:auto;-webkit-mask-image:none;mask-image:none}
+.rset[aria-hidden]{display:none !important}
+.plx{animation:none !important}
 .slide{animation:none !important}
 .s1{opacity:1 !important}
 .in,.in-img,.rv{animation:none !important;opacity:1 !important;clip-path:none !important;transform:none !important}
