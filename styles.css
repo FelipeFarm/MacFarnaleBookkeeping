@@ -96,6 +96,9 @@ h2{font-size:34px !important;line-height:1.12 !important}
 .teamrow::-webkit-scrollbar{display:none}
 .tcard{flex:0 0 82%;scroll-snap-align:center;aspect-ratio:auto !important;min-height:540px}
 .tcard p{font-size:14px !important}
+.revrow{display:flex !important;overflow-x:auto;scroll-snap-type:x mandatory;gap:14px !important;margin:0 -20px;padding:0 20px 8px;scrollbar-width:none}
+.revrow::-webkit-scrollbar{display:none}
+.revrow>figure{flex:0 0 84%;scroll-snap-align:center;padding:26px 22px 24px !important}
 .field input,.field select{font-size:16px;padding:13px 12px}
 .fwrap{padding:52px 20px 24px !important;gap:32px !important}
 .fwrap a{display:inline-block;padding:7px 0}
