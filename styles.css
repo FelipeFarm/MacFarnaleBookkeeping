@@ -101,10 +101,9 @@ h2{font-size:34px !important;line-height:1.12 !important}
 .row h3{font-size:24px !important}
 .conf{padding:24px 22px !important;gap:12px !important}
 .conf>span:nth-child(2){font-size:28px !important}
-.teamrow{display:flex !important;overflow-x:auto;scroll-snap-type:x mandatory;gap:14px !important;margin:0 -20px;padding:0 20px 8px;scrollbar-width:none}
-.teamrow::-webkit-scrollbar{display:none}
-.tcard{flex:0 0 82%;scroll-snap-align:center;aspect-ratio:auto !important;min-height:540px}
-.tcard p{font-size:14px !important}
+.mphoto{max-width:none !important;margin-right:22px}
+.mwrap ul{grid-template-columns:1fr !important;gap:16px !important}
+.mwrap .btn{align-self:stretch !important;text-align:center}
 .rcard{flex-basis:300px !important;padding:26px 22px 24px !important}
 .rset{gap:14px !important;padding-right:14px !important}
 .rtrack{animation-duration:60s !important}
