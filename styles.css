@@ -1,0 +1,69 @@
+/* MacFarlane Bookkeeping and Tax Services — homepage styles */
+body{margin:0;background:#FAF8F4}
+a{color:#412C40;text-decoration:none}
+a:hover{color:#8F5741}
+h1,h2,h3{font-family:'DM Serif Display',Georgia,serif;font-weight:400;margin:0}
+p{margin:0}
+.field{display:flex;flex-direction:column;gap:6px;font-size:12px;font-weight:600;letter-spacing:.04em;color:#5E4A5D}
+.field input,.field select{font:inherit;font-size:15px;font-weight:400;letter-spacing:0;color:#412C40;background:#fff;border:1px solid #D9CCBE;border-radius:6px;padding:11px 12px;outline:none;width:100%;min-width:0;box-sizing:border-box}
+.field input:focus,.field select:focus{border-color:#412C40}
+.in{opacity:0;animation:rise .9s cubic-bezier(.2,.7,.2,1) forwards}
+.d1{animation-delay:.1s}
+.d2{animation-delay:.3s}
+.d3{animation-delay:.5s}
+.in-img{opacity:0;animation:unveil 1.3s cubic-bezier(.6,0,.2,1) .2s forwards}
+@keyframes rise{from{opacity:0;transform:translateY(28px)}
+to{opacity:1;transform:none}
+}
+@keyframes unveil{from{opacity:0;clip-path:inset(0 0 0 100%);transform:scale(1.06)}
+to{opacity:1;clip-path:inset(0 0 0 0);transform:none}
+}
+@supports (animation-timeline: view()){.rv{animation:rise linear both;animation-timeline:view();animation-range:entry 0% entry 75%}
+.rv:nth-child(2){animation-range:entry 8% entry 85%}
+.rv:nth-child(3){animation-range:entry 16% entry 95%}
+.rv:nth-child(4){animation-range:entry 24% entry 100%}
+}
+.btn{transition:translate .25s ease,box-shadow .25s ease}
+.btn:hover{translate:0 -2px;box-shadow:0 10px 24px -10px rgba(65,44,64,.55)}
+.row{transition:background-color .35s ease}
+.row:hover{background:#E9DDCF}
+.row h3{transition:color .3s ease}
+.row:hover h3{color:#8F5741}
+.row .arr{color:#412C40;transition:background-color .3s ease,color .3s ease,rotate .3s ease}
+.row:hover .arr{background:#412C40;color:#FAF8F4;rotate:-45deg}
+@media (max-width:600px){.row{flex-wrap:wrap;gap:16px !important;padding:24px 4px !important}
+.row .arr{display:none !important}
+.row>span:nth-child(2){flex-basis:100% !important}
+}
+.lift{transition:translate .35s ease,box-shadow .35s ease}
+.lift:hover{translate:0 -6px;box-shadow:0 24px 40px -24px rgba(65,44,64,.45)}
+.ph{transition:scale .6s ease}
+.ph:hover{scale:1.02}
+.slide{animation:slide 24s linear infinite both}
+.s2{animation-delay:6s}
+.s3{animation-delay:12s}
+.s4{animation-delay:18s}
+@keyframes slide{0%{opacity:0;transform:scale(1.1)}
+5%{opacity:1}
+25%{opacity:1}
+30%{opacity:0;transform:scale(1.02)}
+100%{opacity:0;transform:scale(1.02)}
+}
+
+.navlight a:not(.btn){color:#FAF8F4}
+.navlight a:not(.btn):hover{color:#E3AE97}
+.stick{position:sticky;top:120px}
+@media (max-width: 900px){.stick{position:static}
+}
+@supports (animation-timeline: view()){.plx{animation:plx linear both;animation-timeline:view();animation-range:cover 0% cover 100%}
+}
+@keyframes plx{from{transform:translateY(-8%)}
+to{transform:translateY(8%)}
+}
+@media (max-width: 600px){.tcard{aspect-ratio:auto !important;min-height:620px}
+}
+@media (prefers-reduced-motion: reduce){.plx{animation:none !important}
+.slide{animation:none !important}
+.s1{opacity:1 !important}
+.in,.in-img,.rv{animation:none !important;opacity:1 !important;clip-path:none !important;transform:none !important}
+}
