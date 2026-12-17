@@ -39,7 +39,6 @@ Pexels, free to use, no attribution required: 8292887, 39910848, 5410081, 367333
 - **Reviews**: the homepage reviews section embeds the GoHighLevel Reputation review widget (kFs8kPAN2yGfIoue6zDf). It loads live reviews from reputationhub.site and resizes itself; manage which reviews show in GHL > Reputation.
 - **Forms** (homepage and contact) are not wired. Connect to the GoHighLevel form/embed.
 - **Download links**: the 4 new checklists are live in `downloads/`. The 7 other forms on tax-preparation.html still point to `#` until the client sends the files.
-- **Referral partner** link on resources.html is a placeholder (`#`) until Mike sends it.
 - **Maps** on contact.html are placeholders that link to Google Maps; swap in embeds if wanted.
 - **Legal pages** have "Last updated: [Month Day, Year]" and should be reviewed by the client.
 
