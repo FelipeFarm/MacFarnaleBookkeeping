@@ -29,7 +29,6 @@ Open `index.html` in a browser. No build step is needed. All pages link to each 
 ## How it works (CSS only, no JavaScript)
 - Hero carousel: 4 slides crossfade every 6 seconds.
 - Scroll reveals, sticky services column and parallax use CSS scroll-driven animations (Chrome, Edge, recent Safari); other browsers just show the content.
-- Testimonials marquee: the set is duplicated (second copy aria-hidden) and slides -50%. Edit both copies when changing reviews.
 - Mobile (760px and below): tap-to-open menu (checkbox toggle), stacked layouts, 16px form fields.
 - Everything animated turns off for visitors with reduced motion enabled.
 
@@ -37,7 +36,7 @@ Open `index.html` in a browser. No build step is needed. All pages link to each 
 Pexels, free to use, no attribution required: 8292887, 39910848, 5410081, 36733363, 7658310, 8441861, 8962452, 7658352, 7012262, 7821540, 8297016. Michael's headshot is the new portrait supplied by the client.
 
 ## Before launch — placeholders
-- **Testimonials** are SAMPLES written for layout. Replace with real reviews (with permission) or Google Business Profile reviews, then remove the "Sample" tags and the note.
+- **Reviews**: the homepage reviews section embeds the GoHighLevel Reputation review widget (kFs8kPAN2yGfIoue6zDf). It loads live reviews from reputationhub.site and resizes itself; manage which reviews show in GHL > Reputation.
 - **Forms** (homepage and contact) are not wired. Connect to the GoHighLevel form/embed.
 - **Download links**: the 4 new checklists are live in `downloads/`. The 7 other forms on tax-preparation.html still point to `#` until the client sends the files.
 - **Referral partner** link on resources.html is a placeholder (`#`) until Mike sends it.
