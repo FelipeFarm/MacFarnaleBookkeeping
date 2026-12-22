@@ -93,6 +93,17 @@ to{transform:translateX(-50%)}
 .hours{width:100%;border-collapse:collapse;font-size:14px}
 .hours td{padding:6px 0}
 .hours td:last-child{text-align:right;color:#412C40;font-weight:500}
+.flag{display:inline-block;vertical-align:middle;margin-left:10px;font-family:Montserrat,sans-serif;font-size:11px;font-weight:600;letter-spacing:.06em;text-transform:uppercase;line-height:1;color:#8F5741;background:#E9DDCF;border-radius:999px;padding:6px 10px;position:relative;top:-3px}
+p,.row h3+span,.jt{text-align:justify;-webkit-hyphens:auto;hyphens:auto}
+[style*="text-align: center"] p{text-align-last:center}
+.clist{list-style:none;margin:0;padding:0;display:flex;flex-direction:column;gap:10px}
+.crow{display:grid;grid-template-columns:auto 1fr auto;gap:10px 16px;align-items:start;padding:18px 20px;background:#FAF8F4;border-radius:0 16px 0 16px}
+@media (max-width: 640px){.crow{grid-template-columns:auto 1fr;padding:16px}
+.crow .when{grid-column:2;justify-self:start}
+.cbox{padding:28px 18px 20px !important}
+.cbox h2{font-size:28px !important}
+}
+.when{flex:none;font-size:12px;font-weight:600;letter-spacing:.04em;text-transform:uppercase;color:#8F5741;background:#E9DDCF;border-radius:999px;padding:6px 12px;white-space:nowrap}
 .mtog,.burger,.monly{display:none}
 @media (max-width: 760px){
 .util{display:none !important}
